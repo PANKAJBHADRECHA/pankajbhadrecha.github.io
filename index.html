@@ -96,7 +96,7 @@
 				<div class="col-md-8 pt-5 about text-justify">
 					<div class="header-1 pt-5 section-anchor" id="about">About</div>
 <p>I’m Pankaj, an IIT Delhi graduate and Data Analyst at HSBC. I build AI agents and work across engineering, product and growth. At GrapeRoot, I worked with the core team on a coding-agent context product that reached <strong>10K+ users across 60+ countries</strong>. At HSBC, I coordinated FEMA.AI development, a regulatory intelligence tool with an <strong>estimated $1M first-year benefit</strong>.</p>
-<p>More recently, I’ve been building voice agents that remember conversations and check actions before carrying them out. I’m also experimenting with native speech models and quantized inference on an 8 GB Mac. I like owning a problem from the first user conversation through building, testing and improving the product.</p>
+<p>More recently, I’ve been building voice agents that remember conversations and check actions before carrying them out. My current model work focuses on speech-to-speech distillation, LoRA fine-tuning and base-versus-tuned evaluations, alongside quantized inference on an 8 GB Mac. I like owning a problem from the first user conversation through building, testing and improving the product.</p>
 <p>Outside work, I enjoy MMA training, going to the gym and playing cricket.</p>
 <p><a class="in-text" href="assets/Pankaj_Kumar_Resume.pdf" target="_blank">View my resume</a> or <a class="in-text" href="mailto:pankajbhadrecha97@gmail.com">get in touch</a>.</p>
 <div class="header-1 pt-5 section-anchor" id="projects">Selected Projects</div>
@@ -111,6 +111,8 @@
 <p>Built a Kannada–English voice reporting prototype using <strong>OpenAI Realtime and WebRTC</strong>, with profile-specific conversation memory and source-linked turn histories. Extended that work into a <strong>Node.js control harness</strong> between the voice model and business actions.</p>
 <p>Implemented confirmation gates, structured tool calls, SQLite persistence and idempotent actions. Corrections invalidate old confirmations, and interrupted read-backs trigger fresh checks before an action can proceed.</p>
 <p>Added regression cases for corrections, interruptions, duplicate requests and tenant isolation. Evaluation traces separate first-audio, turn-completion and action-approval timing. A local payment sandbox checks spoken amounts and dates against the requested action; live telephony and physical audibility remain unverified.</p>
+<p>For booking and payment-promise conversations, I’m building a <strong>speech-to-speech distillation pipeline</strong>. Ran a <strong>rank-8 LoRA pilot on Moshi</strong> using a 308-dialogue corpus and built a base-versus-tuned evaluation harness with checkpoint reloads and audio/transcript inspection. Fixed GPU-memory exhaustion during comparisons by running each model/case pair in an isolated process.</p>
+<p>The first pilot validated training and comparison mechanics, but neither model passed the two held-out first-turn task-relevance checks. Current work focuses on data quality, voice diversity and staged training. <strong>LFM3 is the next student candidate to screen</strong> against the same booking and payment cases; its evaluation is planned. Streaming latency and task quality are measured separately from full buffered generation time.</p>
 </article>
 <article class="project-item"><h3 class="papertitle project-heading">Local Speech Lab</h3>
 <p class="project-meta">Independent project · Apple Silicon</p>
@@ -139,7 +141,7 @@
 <div class="header-1 pt-5 section-anchor" id="skills">Skills</div>
 <p class="mb-2"><strong>Agents &amp; Voice</strong> · LLMs, RAG, context engineering, system prompting, conversational states, OpenAI Realtime, WebRTC</p>
 <p class="mb-2"><strong>Engineering &amp; Inference</strong> · Python, SQL, JavaScript/Node.js, MLX, SQLite, Git, GCP, latency and memory measurement</p>
-<p class="mb-2"><strong>ML &amp; Evaluation</strong> · RLHF, PPO, reward modelling, NLP, Scikit-learn, model validation, regression tests</p>
+<p class="mb-2"><strong>ML &amp; Evaluation</strong> · LoRA fine-tuning, speech-to-speech distillation experiments, base-versus-tuned evaluation, RLHF, PPO, reward modelling, regression tests</p>
 <p class="mb-2"><strong>Product &amp; Analytics</strong> · User interviews, community feedback, product strategy, growth, Power BI, Qlik Sense</p>
 <div class="header-1 pt-5 section-anchor" id="education">Education</div>
 <article class="project-item"><h3 class="papertitle project-heading">Indian Institute of Technology Delhi (IIT-D)</h3>
@@ -147,7 +149,7 @@
 </article>
 <div class="header-1 pt-5 section-anchor" id="timeline">Timeline</div>
 <div class="news-scroll">
-<div class="news-item"><strong>Current work</strong> · Street Voice, a voice control harness and local MLX speech-model experiments.</div>
+<div class="news-item"><strong>Current work</strong> · Speech-to-speech distillation, Moshi LoRA experiments, voice action controls and local MLX inference. LFM3 screening is next.</div>
 <div class="news-item"><strong>2026</strong> · Winner, Deloitte × HSBC GenAI Hackathon, first out of 160 teams across HSBC.</div>
 <div class="news-item"><strong>Q2 2026</strong> · Received the HSBC Dynamo Award.</div>
 <div class="news-item"><strong>2026</strong> · Cleared the FEDAI Foreign Exchange Operations examination.</div>
@@ -155,7 +157,7 @@
 <div class="news-item"><strong>May 2025</strong> · Graduated from IIT Delhi.</div>
 <div class="news-item"><strong>May–July 2023</strong> · Advanced AI Application Intern at Invisible Technologies.</div>
 </div>
-<p class="updated-date">Updated 11 December 2026</p>
+<p class="updated-date">Updated 22 December 2026</p>
 </div>
 <div class="col-12">
 					<a class="menulink source-link" target="_blank" href="https://github.com/PANKAJBHADRECHA/pankajbhadrecha.github.io">
